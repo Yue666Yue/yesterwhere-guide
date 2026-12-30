@@ -21,6 +21,12 @@ When the Colosseum opened in Rome, which dynasty ruled China?
 | [1450](https://yesterwhere.nextisle.com/en/?utm_source=github&utm_medium=referral#v2/1450/300//m/it,cn//it) | Italy, China | Compare Renaissance Italy with Ming China. Move a century forward. Which period labels change? |
 | [1500](https://yesterwhere.nextisle.com/en/?utm_source=github&utm_medium=referral#v2/1500/300//m/cn,in,eg,it,fr,mx,pe,jp//cn) | Eight regions | Find Mexico and Peru, then move to 1550. Which transitions fall between those two dates? |
 
+## A five-minute history lesson
+
+[**Which year changed the timeline in both England and Japan?**](lessons/england-japan.md) · [中文版](lessons/england-japan-zh.md)
+
+Follow two clues from Shakespeare’s theatre and the city of Edo. Compare two dates, check the sources and write a museum label with a partner. Includes a worksheet and a sample answer.
+
 ## How to read the timeline
 
 1. Choose a year at the top or scroll up and down through time.
